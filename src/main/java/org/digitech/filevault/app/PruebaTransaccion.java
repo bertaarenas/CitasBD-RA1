@@ -22,7 +22,7 @@ public class PruebaTransaccion {
                 ps.setString(5, "TRANSACCION");
                 ps.executeUpdate();
 
-                if (true) throw new SQLException("Fallo simulado");
+                // if (true) throw new SQLException("Fallo simulado");
 
                 conn.commit();
                 System.out.println("Cita guardada con commit");
