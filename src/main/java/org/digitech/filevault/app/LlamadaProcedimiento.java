@@ -18,7 +18,7 @@ public class LlamadaProcedimiento {
             cs.setInt(1, 1);
             cs.setInt(2, 1);
             cs.setInt(3, 2027);
-            cs.registerOutParameter(4, Types.INTEGER);  
+            cs.registerOutParameter(4, Types.INTEGER);
 
             cs.execute();
 
